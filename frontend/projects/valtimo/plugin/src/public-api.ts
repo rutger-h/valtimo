@@ -139,3 +139,8 @@ export * from './lib/plugins/besluiten-api/components/get-besluit/get-besluit-co
 /* exact */
 export * from './lib/plugins/exact/exact.plugin.specification';
 export * from './lib/plugins/exact/exact-plugin.module';
+/* open-meteo */
+export * from './lib/plugins/open-meteo/open-meteo-plugin.module';
+export * from './lib/plugins/open-meteo/open-meteo-plugin.specification';
+export * from './lib/plugins/open-meteo/components/open-meteo-configuration/open-meteo-configuration.component';
+export * from './lib/plugins/open-meteo/components/get-current-weather-configuration/get-current-weather-configuration.component';

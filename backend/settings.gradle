@@ -31,6 +31,7 @@ include(
     "document-generation:local-document-generation",
     "document-generation:smartdocuments",
     "exact-plugin",
+    "open-meteo-plugin",
     "exporter",
     "form",
     "form-flow",
