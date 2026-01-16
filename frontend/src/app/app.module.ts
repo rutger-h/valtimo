@@ -113,6 +113,8 @@ import {
   verzoekPluginSpecification,
   ZakenApiPluginModule,
   zakenApiPluginSpecification,
+  OpenMeteoPluginModule,
+  openMeteoPluginSpecification,
 } from '@valtimo/plugin';
 import {ObjectManagementModule} from '@valtimo/object-management';
 import {ObjectModule} from '@valtimo/object';
@@ -210,6 +212,7 @@ export function tabsFactory() {
     WidgetModule,
     IkoPluginModule,
     IkoModule,
+    OpenMeteoPluginModule,
     ...(environment.production ? [] : devImports),
   ],
   providers: [
@@ -232,6 +235,7 @@ export function tabsFactory() {
         smartDocumentsPluginSpecification,
         zakenApiPluginSpecification,
         verzoekPluginSpecification,
+        openMeteoPluginSpecification,
       ],
     },
     ...(environment.production ? [] : devProviders),
